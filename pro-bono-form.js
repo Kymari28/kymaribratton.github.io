@@ -5,6 +5,13 @@
   var form = document.getElementById("pro-bono-form");
   if (!form) return;
 
+  // A link to #pro-bono should arrive with the application open.
+  function openFromHash() {
+    if (window.location.hash === "#pro-bono") document.getElementById("apply").open = true;
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
+
   var done = form.querySelector("[data-apply-done]");
   var status = form.querySelector("[data-apply-status]");
 

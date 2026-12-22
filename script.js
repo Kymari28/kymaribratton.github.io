@@ -1452,3 +1452,45 @@
     }
   }
 })();
+
+/* Case studies are long on phones: a small "Sections" menu to jump around. */
+(function () {
+  var main = document.querySelector("main[data-case]");
+  if (!main) return;
+
+  var headings = Array.prototype.filter.call(main.querySelectorAll("section h2"), function (h) {
+    return h.getClientRects().length > 0;
+  });
+  if (headings.length < 4) return;
+
+  var menu = document.createElement("details");
+  menu.className = "case-jump is-hidden";
+  var summary = document.createElement("summary");
+  summary.textContent = "Sections";
+  var list = document.createElement("ul");
+
+  headings.forEach(function (heading, i) {
+    if (!heading.id) heading.id = "section-" + (i + 1);
+    var link = document.createElement("a");
+    link.href = "#" + heading.id;
+    link.textContent = heading.textContent.trim().replace(/\s+/g, " ");
+    link.addEventListener("click", function () { menu.open = false; });
+    var item = document.createElement("li");
+    item.appendChild(link);
+    list.appendChild(item);
+  });
+
+  menu.appendChild(summary);
+  menu.appendChild(list);
+  document.body.appendChild(menu);
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.open) { menu.open = false; summary.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (menu.open && !menu.contains(e.target)) menu.open = false;
+  });
+  window.addEventListener("scroll", function () {
+    menu.classList.toggle("is-hidden", window.scrollY < window.innerHeight * 0.8);
+  }, { passive: true });
+})();
