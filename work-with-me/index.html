@@ -27,7 +27,7 @@
       rel="stylesheet"
     />
     <script>document.documentElement.classList.add("js")</script>
-    <link rel="stylesheet" href="/styles.css?v=20261113l" />
+    <link rel="stylesheet" href="/styles.css?v=20261221a" />
   </head>
 
   <body>
@@ -102,6 +102,7 @@
                 <li>Accessibility built in from the start</li>
                 <li>Full build and launch</li>
               </ul>
+              <a class="link" href="#pricing">Sites start at $500. See pricing</a>
             </article>
 
             <article class="panel" data-reveal>
@@ -370,7 +371,184 @@
         </div>
       </section>
 
-      <section class="section section--tint">
+      <section class="section shell" id="pricing">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow eyebrow--rule">Pricing</p>
+          <h2 class="display-title display-title--sm">What a Site Costs</h2>
+          <p class="section-intro">
+            Starting prices for custom-coded sites. You'll get a fixed quote before any
+            work begins.
+          </p>
+        </div>
+
+        <ul class="price-list" data-reveal>
+          <li>
+            <div>
+              <h3>One page</h3>
+              <p>Up to six sections and a contact form. A clear home for one offer or practice.</p>
+            </div>
+            <p class="price"><span>from</span> $500</p>
+          </li>
+          <li>
+            <div>
+              <h3>Three pages</h3>
+              <p>Room to separate who you are, what you offer, and how to reach you.</p>
+            </div>
+            <p class="price"><span>from</span> $1,000</p>
+          </li>
+          <li>
+            <div>
+              <h3>Five pages</h3>
+              <p>For a business or organization with several services or audiences.</p>
+            </div>
+            <p class="price"><span>from</span> $1,600</p>
+          </li>
+          <li>
+            <div>
+              <h3>Eight pages</h3>
+              <p>For programs, resources, and content that need a clear structure.</p>
+            </div>
+            <p class="price"><span>from</span> $2,400</p>
+          </li>
+          <li>
+            <div>
+              <h3>Extra page</h3>
+              <p>Added to any of the sites above.</p>
+            </div>
+            <p class="price">$150</p>
+          </li>
+        </ul>
+
+        <div class="grid-3">
+          <article class="panel" data-reveal>
+            <h3>Every site includes</h3>
+            <ul class="detail-list">
+              <li>Custom design and code, with no page builder</li>
+              <li>Layouts for phone, tablet, and desktop</li>
+              <li>Accessibility and basic SEO</li>
+              <li>One revision round for one page, two for larger sites</li>
+              <li>Launch on your domain</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-reveal>
+            <h3>Quoted separately</h3>
+            <ul class="detail-list">
+              <li>Copywriting and photography</li>
+              <li>Booking tools, blogs, and shops</li>
+              <li>Extra revision rounds</li>
+              <li>Domain and hosting fees</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-reveal>
+            <h3>Good to know</h3>
+            <ul class="detail-list">
+              <li><strong>Payment.</strong> Half to start, half before launch.</li>
+              <li><strong>Nonprofits.</strong> 20% off any site.</li>
+              <li><strong>Monthly care.</strong> $75 a month for up to one hour of updates.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="pro-bono">
+        <div class="shell">
+          <div class="section-head section-head--center" data-reveal>
+            <p class="eyebrow eyebrow--rule">Pro bono</p>
+            <h2 class="display-title display-title--sm">Apply for a Free Site</h2>
+            <p class="section-intro">
+              Once a year, I design and build a site of up to five pages, free, for a group or
+              founder doing good work without the budget for a website.
+            </p>
+          </div>
+
+          <div class="apply-layout">
+            <div class="apply-notes" data-reveal>
+              <h3>Who can apply</h3>
+              <p>
+                Nonprofits, community groups, and early-stage wellness or mission-driven
+                founders. You don't need 501(c)(3) status.
+              </p>
+              <h3>What you get</h3>
+              <p>
+                Strategy, design, and a custom-coded site of up to five pages, with one revision
+                round and 30 days of fixes after launch.
+              </p>
+              <h3>What I ask of you</h3>
+              <ul class="detail-list">
+                <li>One person who can make decisions</li>
+                <li>Your text and photos ready before I start designing</li>
+                <li>Any domain and hosting fees</li>
+                <li>Permission to share the project as a case study</li>
+              </ul>
+            </div>
+
+            <!-- No server: pro-bono-form.js turns the answers into an email draft. -->
+            <form
+              class="card apply-form"
+              id="pro-bono-form"
+              action="mailto:kymaribratton@gmail.com?subject=Pro%20bono%20website%20application"
+              method="post"
+              enctype="text/plain"
+            >
+              <p class="apply-hint">All fields are required unless marked optional.</p>
+              <div class="apply-pair">
+                <div class="field">
+                  <label for="pb-name">Your name</label>
+                  <input id="pb-name" name="Name" type="text" autocomplete="name" maxlength="80" required />
+                </div>
+                <div class="field">
+                  <label for="pb-email">Email</label>
+                  <input id="pb-email" name="Email" type="email" autocomplete="email" maxlength="120" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="pb-org">Organization or project</label>
+                <input id="pb-org" name="Organization" type="text" autocomplete="organization" maxlength="120" required />
+              </div>
+              <div class="field">
+                <label for="pb-who">What do you do, and who do you serve?</label>
+                <textarea id="pb-who" name="What we do and who we serve" rows="3" maxlength="400" required></textarea>
+              </div>
+              <div class="field">
+                <label for="pb-goal">What should the website help people do?</label>
+                <textarea id="pb-goal" name="What the site should help people do" rows="3" maxlength="400" required></textarea>
+              </div>
+              <div class="field">
+                <label for="pb-current">Do you have a site now? What isn't working? <span>(optional)</span></label>
+                <textarea id="pb-current" name="Current site" rows="2" maxlength="300"></textarea>
+              </div>
+              <div class="field">
+                <label for="pb-budget">Approximate annual budget</label>
+                <input id="pb-budget" name="Annual budget" type="text" maxlength="80" required />
+              </div>
+              <div class="field">
+                <label for="pb-lead">Who will make decisions and provide content?</label>
+                <input id="pb-lead" name="Decisions and content" type="text" maxlength="160" required />
+              </div>
+              <div class="field">
+                <label for="pb-date">Is there a date you need it by, and why? <span>(optional)</span></label>
+                <input id="pb-date" name="Timing" type="text" maxlength="160" />
+              </div>
+              <button class="button button--primary" type="submit">Create application email</button>
+              <p class="apply-hint">
+                This opens a draft in your email app. Nothing is sent until you send it.
+              </p>
+              <div class="apply-done" data-apply-done hidden>
+                <p>
+                  If no draft opened, copy your answers and email them to
+                  <a href="mailto:kymaribratton@gmail.com">kymaribratton@gmail.com</a>.
+                </p>
+                <button class="button button--secondary" type="button" data-apply-copy>Copy my answers</button>
+              </div>
+              <p class="apply-status" role="status" data-apply-status></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
         <div class="shell">
           <article class="card contact-card" data-reveal>
             <div>
@@ -408,5 +586,6 @@
     </footer>
 
     <script src="/script.js?v=20261113l" defer></script>
+    <script src="/pro-bono-form.js?v=20261221a" defer></script>
   </body>
 </html>
